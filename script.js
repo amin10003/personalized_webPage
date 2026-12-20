@@ -139,7 +139,26 @@ function display() {
 
     const styleH1 = display_div.querySelector("h1")
     styleH1.style.fontSize = "25px"
-    styleH1.style.fontWeight = 'bold'
+  styleH1.style.fontWeight = 'bold'
+    function display_quote() {
+        const quote_p = display_div.querySelector("ul");
+        const quotArr = ["Starve your distractions, feed your focus",
+            "Action is the foundational key to all success.",
+            "Simplicity is about subtracting the obvious and adding the meaningful.",
+            "You don't have to see the whole staircase, just take the first step.",
+            "Done is better than perfect."]
+
+        for (let index = 0; index < 5; index++) {
+            const randomIndex = Math.floor(Math.random() * quotArr.length);
+
+            const li = document.createElement("li");
+
+            li.textContent = `${index + 1}:${quotArr[randomIndex]} `;
+            quote_p.appendChild(li);
+
+        }
+    }
+    display_quote();
 
 
     
