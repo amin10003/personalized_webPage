@@ -50,7 +50,9 @@ function display() {
 
     const styleH1 = display_div.querySelector("h1")
     styleH1.style.fontSize = "25px"
-  styleH1.style.fontWeight = 'bold'
+    styleH1.style.fontWeight = 'bold'
+
+
     function display_quote() {
         const quote_p = display_div.querySelector("ul");
         const quotArr = ["Starve your distractions, feed your focus",
@@ -71,12 +73,9 @@ function display() {
     }
     display_quote();
 
-
-    
    
 }
 
 if (localStorage.getItem("user")) {
     display();
 }
-
