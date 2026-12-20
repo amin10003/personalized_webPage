@@ -123,3 +123,26 @@ form.addEventListener("submit", (e) => {
 
     display();
 });
+
+function display() {
+    const getSavedUser = localStorage.getItem("user");
+
+    const convertSavedUser = JSON.parse(getSavedUser);
+
+    const display_div = document.getElementById("diplay_");
+
+    display_div.innerHTML = `
+        <h1>Hi ${convertSavedUser.name}</h1>
+        <p>Your age in Months : ${convertSavedUser.age}</p>
+        <ul></ul>
+         `;
+
+    const styleH1 = display_div.querySelector("h1")
+    styleH1.style.fontSize = "25px"
+    styleH1.style.fontWeight = 'bold'
+
+
+    
+   
+}
+
