@@ -165,3 +165,7 @@ function display() {
    
 }
 
+if (localStorage.getItem("user")) {
+    display();
+}
+
